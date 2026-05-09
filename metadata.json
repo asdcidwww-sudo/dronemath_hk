@@ -1,0 +1,5 @@
+{
+  "name": "DroneMath: Polygon Pilot",
+  "description": "A gamified K12 math application combining drone flight simulation with geometry reasoning. Students program a drone to fly polygon paths by calculating interior angles.",
+  "requestFramePermissions": []
+}
